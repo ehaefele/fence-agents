@@ -351,7 +351,7 @@ def main():
 	all_opt["stonith_status_sleep"]["default"] = "10"
 	all_opt["proxy"]["default"] = ""
 	all_opt["profile"]["default"] = ""
-	all_opt["token"]["default"] = "instance_identity"
+	all_opt["token"]["default"] = "identity_token"
 
 	options = check_input(device_opt, process_input(device_opt))
 
